@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sunset.webp">
-    <img src="assets/seaside.webp" width="100%" alt="Nijika Ijichi turns to smile on the way home. By day she’s at the seaside, by dusk on a footbridge above the trains.">
+    <img src="assets/seaside.webp" width="100%" alt="Nijika Ijichi smiles by the sea in daylight. At sunset, she glances back with a smile as a train passes beyond the railing.">
   </picture>
 </p>
 
