@@ -1,0 +1,8 @@
+{
+  "name": "profile-metrics",
+  "private": true,
+  "dependencies": {
+    "@fontsource/nunito": "5.3.1",
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

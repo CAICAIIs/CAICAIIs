@@ -1,30 +1,37 @@
-## Hi, I'm CAICAIIs
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=愚者在月影之中怀抱虚妄)<br>
-**Undergraduate developer exploring AI infrastructure through open source.**
-
-## 🧭 About Me
-
-- Love coding
-- Love watching anime
-- Love playing games
-- I often use QQ, feel free to add me: 3360776475
-
-<p align="center">
-  <img src="moe.jpg" alt="moe image" width="260" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sunset.webp">
+    <img src="assets/seaside.webp" width="100%" alt="Nijika Ijichi turns to smile on the way home. By day she’s at the seaside, by dusk on a footbridge above the trains.">
+  </picture>
 </p>
 
-## 🔭 Currently contributing to
+### Hi, I’m CAICAIIs!
 
-| Project | Area | About |
-| --- | --- | --- |
-| [PegaInfer](https://github.com/pegainfer-project/pegainfer) | Rust/CUDA LLM inference | Pure Rust + CUDA LLM inference engine with no PyTorch or model framework runtime |
-| [Mooncake](https://github.com/kvcache-ai/Mooncake) | LLM serving / KV cache | KVCache-centric disaggregated architecture for LLM serving |
-| [vLLM](https://github.com/vllm-project/vllm) | LLM inference / serving | High-throughput and memory-efficient inference and serving engine for LLMs |
-| [Apache Dubbo-Go](https://github.com/apache/dubbo-go) | Go RPC / microservices | Go implementation of Apache Dubbo for building RPC and microservice systems |
-| [Apache Seata-Go](https://github.com/apache/incubator-seata-go) | Distributed transactions | Go implementation of Seata for distributed transaction coordination |
-
-## 📈 GitHub Activity
+I’m an undergrad working on open-source LLM inference and serving.<br>I love anime and games. You can find me on QQ at `3360776475`.
 
 <p align="center">
-  <img src="https://yourinsights.vercel.app/api/insight?username=CAICAIIs&theme=radical&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="CAICAIIs stats card" width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stars-dark-mobile-still.webp">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 560px)" srcset="assets/stars-mobile-still.webp">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/stars-dark-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stars-still.webp">
+    <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stars-dark-mobile.webp">
+    <source media="(max-width: 560px)" srcset="assets/stars-mobile.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.webp">
+    <img src="assets/stars.webp" width="720" alt="GitHub activity — 16 stars earned, 291 merged PRs, 107 PRs reviewed, 114 issues opened.">
+  </picture>
 </p>
+
+### Setlist &nbsp; ♪
+
+`01` &nbsp; **[PegaInfer](https://github.com/pegainfer-project/pegainfer)** · LLM inference engine in Rust and CUDA
+
+`02` &nbsp; **[Mooncake](https://github.com/kvcache-ai/Mooncake)** · LLM serving with a shared KV cache
+
+`03` &nbsp; **[vLLM](https://github.com/vllm-project/vllm)** · High-throughput LLM serving
+
+`04` &nbsp; **[Apache Dubbo-Go](https://github.com/apache/dubbo-go)** · RPC framework for Go microservices
+
+`05` &nbsp; **[Apache Seata-Go](https://github.com/apache/incubator-seata-go)** · Distributed transactions in Go
+
+<p align="center"><sub>愚者在月影之中怀抱虚妄</sub></p>
