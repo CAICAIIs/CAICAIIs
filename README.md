@@ -7,7 +7,7 @@
 
 ### Hi, I’m CAICAIIs!
 
-I’m an undergrad working on open-source LLM inference and serving.<br>I love anime and games. You can find me on QQ at `3360776475`.
+I’m an undergrad at Nanchang University working on open-source LLM inference and serving.<br>I love anime and games. You can find me on QQ at `3360776475`.
 
 <p align="center">
   <picture>
