@@ -34,4 +34,6 @@ I’m an undergrad working on open-source LLM inference and serving.<br>I love a
 
 `05` &nbsp; **[Apache Seata-Go](https://github.com/apache/incubator-seata-go)** · Distributed transactions in Go
 
-<p align="center"><sub>愚者在月影之中怀抱虚妄</sub></p>
+<p align="center">
+  <img src="assets/magic.webp" width="428" alt="相信的心就是你的魔法">
+</p>
