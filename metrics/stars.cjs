@@ -33,13 +33,14 @@ function publicCounts() {
   return [stars, ...['merged', 'reviewed', 'issues'].map((k) => count(pages[0].data[k].issueCount))];
 }
 
-// Kessoku Band colors from https://bocchi.rocks/tv/assets/css/page/character.css
-// Label, official accent, tilt (radians).
+// Fills sample the hair in the TV character portraits. Orbits and flares use
+// the corresponding accents from https://bocchi.rocks/tv/assets/css/page/character.css
+// Label, fill, accent, tilt (radians), optional number color for dark fills.
 const palette = [
-  ['Stars earned', '#ffb400', -0.16], // Nijika
-  ['Merged PRs', '#ff2291', 0.12], // Hitori
-  ['PRs reviewed', '#02d1e0', -0.11], // Ryo
-  ['Issues opened', '#ff4637', 0.16], // Ikuyo
+  ['Stars earned', '#f1ce5e', '#ffb400', -0.16], // Nijika
+  ['Merged PRs', '#f69db2', '#ff2291', 0.12], // Hitori
+  ['PRs reviewed', '#3861a6', '#02d1e0', -0.11, '#ffffff'], // Ryo
+  ['Issues opened', '#df4955', '#ff4637', 0.16], // Ikuyo
 ];
 for (const weight of [800, 900]) {
   const file = require.resolve('@fontsource/nunito/files/nunito-latin-' + weight + '-normal.woff');
@@ -70,7 +71,7 @@ function frame(values, columns, phase, night) {
       ctx.stroke(shape);
     }
   }
-  palette.forEach(([title, accent, angle], i) => {
+  palette.forEach(([title, fill, accent, angle, ink = '#161225'], i) => {
     ctx.save();
     ctx.translate(100 + (i % columns) * 200, 70 + Math.floor(i / columns) * 165);
     ctx.setLineDash([1, 6]);
@@ -81,7 +82,7 @@ function frame(values, columns, phase, night) {
     // Offset the two passes slightly, like the ink on a screen-printed gig poster.
     ctx.scale(0.955, 0.955);
     ctx.translate(2.5, 2.5);
-    paint(star, accent);
+    paint(star, fill);
     ctx.translate(-4, -4.5);
     paint(star, null, night ? '#eeedf4' : '#242136', 1.75);
     ctx.translate(1.5, 2);
@@ -92,7 +93,7 @@ function frame(values, columns, phase, night) {
     ctx.strokeStyle = accent;
     ctx.stroke();
     ctx.restore();
-    ctx.fillStyle = '#161225';
+    ctx.fillStyle = ink;
     ctx.font = '33px Band900';
     ctx.fillText(String(values[i]), 0, 10, 63);
     ctx.font = '17px Band800';
